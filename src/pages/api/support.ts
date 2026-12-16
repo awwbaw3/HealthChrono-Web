@@ -3,8 +3,8 @@ import type { APIRoute } from 'astro';
 export const prerender = false;
 
 const RESEND_API_URL = 'https://api.resend.com/emails';
-const DEFAULT_FROM_EMAIL = 'HealthChrono Support <support@drit.ninja>';
-const DEFAULT_TO_EMAIL = 'info@drit.ninja';
+const DEFAULT_FROM_EMAIL = 'HealthChrono Support <healthchrono@drit.ninja>';
+const DEFAULT_TO_EMAIL = 'healthchrono@drit.ninja';
 
 interface SupportPayload {
   name: string;
@@ -217,12 +217,12 @@ export const POST: APIRoute = async ({ request }) => {
         JSON.stringify({
           ok: false,
           error:
-            'Unable to send your request right now. Please email info@drit.ninja directly.',
+            'Unable to send your request right now. Please email healthchrono@drit.ninja directly.',
         }),
         { status: 502, headers: { 'Content-Type': 'application/json' } },
       );
     }
-    return new Response('Unable to deliver ticket right now. Please email info@drit.ninja.', {
+    return new Response('Unable to deliver ticket right now. Please email healthchrono@drit.ninja.', {
       status: 502,
       headers: { 'Content-Type': 'text/plain; charset=utf-8' },
     });
@@ -244,7 +244,7 @@ export const POST: APIRoute = async ({ request }) => {
           <p style="margin: 0 0 6px 0; font-size: 13px; color: #475569;"><strong>Topic:</strong> ${safeTopic} &bull; <strong>Platform:</strong> ${safePlatform}</p>
           <p style="margin: 0; font-size: 14px; line-height: 1.5;">${safeMessage}</p>
         </div>
-        <p style="font-size: 12px; color: #64748b;">Need to add details? Reply to this email or write to info@drit.ninja.</p>
+        <p style="font-size: 12px; color: #64748b;">Need to add details? Reply to this email or write to healthchrono@drit.ninja.</p>
       </div>
     `,
     text: [

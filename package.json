@@ -1,7 +1,7 @@
 {
   "name": "healthchrono-web",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Official marketing website and legal portal for HealthChrono",
   "scripts": {
     "dev": "astro dev",

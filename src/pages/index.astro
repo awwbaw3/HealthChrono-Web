@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="HealthChrono: Rx Bottle Scanner, Med Tracker & Symptom Companion">
+<Layout title="HealthChrono — Simple Medication, Refill &amp; Symptom Tracker">
   <!-- HERO SECTION -->
   <section class="relative overflow-hidden bg-gradient-to-b from-white via-slate-50 to-emerald-50/40 pt-16 pb-24 lg:pt-24 lg:pb-32 border-b border-slate-200/60">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -11,15 +11,15 @@ import Layout from '../layouts/Layout.astro';
         <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 border border-emerald-200">
             <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-            Built for Complex Prescriptions, GLP-1 Protocols &amp; Chronic Care
+            Made for everyday life — from weekly shots to daily pill organizers
           </div>
 
           <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.12] font-heading">
-            Turn Pill Bottles &amp; Daily Logs into <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-600">Physician-Ready</span> Clarity.
+            Keep Track of Your Meds &amp; Symptoms <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-600">Without the Stress.</span>
           </h1>
 
           <p class="text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
-            Snap your prescription bottle on-device, verify drugs via openFDA NDC and prescribers via CMS NPPES NPI, rotate injection sites, call in refills from one ADA-friendly screen, and hand your doctor a structured clinical PDF.
+            Snap a quick photo of any pill bottle to add it in seconds, get gentle reminders for any schedule, call in refills without squinting at tiny print, and walk into your next doctor visit with a clear summary of how you've actually been feeling.
           </p>
 
           <!-- Store Download Buttons & Action -->
@@ -49,15 +49,15 @@ import Layout from '../layouts/Layout.astro';
           <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-y-2 gap-x-6 text-xs text-slate-600 font-medium">
             <span class="inline-flex items-center gap-1.5">
               <svg class="w-4 h-4 text-emerald-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              On-Device Bottle Photos
+              Free to start, zero ads
             </span>
             <span class="inline-flex items-center gap-1.5">
               <svg class="w-4 h-4 text-emerald-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              FDA NDC + CMS NPI Verified
+              Works even without Wi-Fi
             </span>
             <span class="inline-flex items-center gap-1.5">
               <svg class="w-4 h-4 text-emerald-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
-              Offline-First &amp; Biometric Lock
+              Your health info stays private
             </span>
           </div>
         </div>
@@ -66,17 +66,17 @@ import Layout from '../layouts/Layout.astro';
         <div class="lg:col-span-5 flex justify-center lg:justify-end relative">
           <div class="relative w-[280px] sm:w-[320px] rounded-[44px] p-3 bg-slate-900 shadow-2xl ring-1 ring-slate-800/60 transition-transform hover:scale-[1.02] duration-300">
             <div class="relative rounded-[36px] overflow-hidden bg-slate-950 aspect-[9/19.5]">
-              <img src="/screenshots/01_dashboard.png" alt="HealthChrono Today Hub Dashboard" class="w-full h-full object-cover" />
+              <img src="/screenshots/01_dashboard.png" alt="HealthChrono Today Checklist Screen" class="w-full h-full object-cover" />
             </div>
 
-            <!-- Floating Verification Card -->
+            <!-- Floating Bottle Scan Card -->
             <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl p-4 shadow-xl border border-slate-100 flex items-center gap-3.5 max-w-[250px]">
               <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-lg">
                 ✓
               </div>
               <div>
-                <div class="text-xs text-slate-500 font-medium">Bottle Verification</div>
-                <div class="text-sm font-bold text-slate-900">FDA NDC + NPI Ready</div>
+                <div class="text-xs text-slate-500 font-medium">Quick Bottle Scan</div>
+                <div class="text-sm font-bold text-slate-900">Snap a photo, skip the typing</div>
               </div>
             </div>
 
@@ -86,8 +86,8 @@ import Layout from '../layouts/Layout.astro';
                 📄
               </div>
               <div class="text-left">
-                <div class="text-[10px] text-slate-500 font-medium">Clinical Export</div>
-                <div class="text-xs font-bold text-slate-900">1-Tap PDF Brief</div>
+                <div class="text-[10px] text-slate-500 font-medium">Doctor Visits</div>
+                <div class="text-xs font-bold text-slate-900">1-Tap Printable Summary</div>
               </div>
             </div>
           </div>
@@ -101,20 +101,67 @@ import Layout from '../layouts/Layout.astro';
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-slate-800">
         <div class="px-4">
-          <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 font-heading">On-Device OCR</div>
-          <div class="text-xs sm:text-sm text-slate-400 mt-1 font-medium">Bottle Photos Never Upload</div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 font-heading">Snap &amp; Go</div>
+          <div class="text-xs sm:text-sm text-slate-400 mt-1 font-medium">Scan pill bottles — photos stay on your phone</div>
         </div>
         <div class="px-4 pt-6 md:pt-0">
-          <div class="text-2xl sm:text-3xl font-extrabold text-teal-400 font-heading">FDA + CMS NPI</div>
-          <div class="text-xs sm:text-sm text-slate-400 mt-1 font-medium">Authoritative Rx Verification</div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-teal-400 font-heading">Easy Refills</div>
+          <div class="text-xs sm:text-sm text-slate-400 mt-1 font-medium">Big Rx numbers &amp; 1-tap pharmacy calling</div>
         </div>
         <div class="px-4 pt-6 md:pt-0">
-          <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 font-heading">1-Tap Refills</div>
-          <div class="text-xs sm:text-sm text-slate-400 mt-1 font-medium">ADA Call-In Center by Pharmacy</div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 font-heading">All-in-One</div>
+          <div class="text-xs sm:text-sm text-slate-400 mt-1 font-medium">Daily meds, shots &amp; symptoms side by side</div>
         </div>
         <div class="px-4 pt-6 md:pt-0">
-          <div class="text-2xl sm:text-3xl font-extrabold text-teal-400 font-heading">0 Trackers</div>
-          <div class="text-xs sm:text-sm text-slate-400 mt-1 font-medium">No Ads &amp; No Data Sales</div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-teal-400 font-heading">Zero Ads</div>
+          <div class="text-xs sm:text-sm text-slate-400 mt-1 font-medium">Private by default — we never sell your data</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY PEOPLE SWITCH TO HEALTHCHRONO -->
+  <section id="why-healthchrono" class="py-20 bg-slate-50 border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 space-y-4">
+        <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-600">Why People Switch to HealthChrono</h2>
+        <p class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 font-heading">
+          One Calm App Instead of Sticky Notes, Alarms &amp; Three Different Trackers.
+        </p>
+        <p class="text-base text-slate-600 leading-relaxed">
+          Most health apps are either overloaded with confusing charts, packed with ads, or only track pills without letting you log how you feel. HealthChrono is designed to be clear enough for your grandparents and fast enough for everyday life.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-sm space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl">
+            👀
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 font-heading">Easy on the eyes, easy to use</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Clean large text, dark &amp; light modes, generous buttons, and giant prescription numbers you can read while talking to your pharmacy — no zooming or squinting required.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-sm space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center text-xl">
+            ⚡
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 font-heading">Skip the tedious typing</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Point your camera at a curved pill bottle and let HealthChrono fill in the medication, dose, refill details, and pharmacy phone number for you in seconds.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-sm space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl">
+            🤝
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 font-heading">No ads, no data selling, no trap</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Use the core tracker free forever, upgrade for less than a cup of coffee a month if you want cloud backups and visit summaries, or pay once for Lifetime access.
+          </p>
         </div>
       </div>
     </div>
@@ -124,54 +171,54 @@ import Layout from '../layouts/Layout.astro';
   <section id="features" class="py-24 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-20 space-y-4">
-        <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-600">Why HealthChrono Leads</h2>
+        <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-600">Everything You Need in One Place</h2>
         <p class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 font-heading">
-          Everything Other Trackers Force You to Split Across 3 Apps.
+          Built for Real Mornings, Busy Weeks &amp; Doctor Visits.
         </p>
         <p class="text-base text-slate-600 leading-relaxed">
-          From curved pill bottle OCR and CMS NPI prescriber verification to GLP-1 site rotation and physician-ready PDF briefs, HealthChrono brings clinical precision to daily self-care without enterprise prices or ad trackers.
+          Whether you're managing one weekly shot, helping a parent stay on schedule, or juggling multiple prescriptions, HealthChrono keeps everything clear and calm.
         </p>
       </div>
 
-      <!-- Feature 1: On-Device Bottle OCR + FDA + CMS NPI -->
+      <!-- Feature 1: Quick Bottle Scanner -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-24">
         <div class="lg:col-span-6 space-y-6 order-2 lg:order-1">
           <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-xl">
             📷
           </div>
           <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 font-heading">
-            On-Device Rx Bottle Scanner with FDA &amp; CMS NPI Verification
+            Point, Snap &amp; Done — No More Typing Tiny Labels
           </h3>
           <p class="text-slate-600 leading-relaxed">
-            Use the 2x Macro portrait scanner to photograph up to three angles of any curved pill bottle. HealthChrono stitches split instructions, recovers noisy dates, verifies your drug via public openFDA NDC records, and checks your doctor or PA-C against the official US CMS NPPES NPI Registry—auto-correcting label typos and filling their office phone.
+            Curved pill bottles are hard to read. Just snap up to three quick angles with the built-in zoom camera and HealthChrono reads the name, dose, instructions, refill count, and pharmacy info right on your phone.
           </p>
           <ul class="space-y-3 text-sm text-slate-700 font-medium">
             <li class="flex items-center gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs">✓</span>
-              Zero-AI deterministic bottle extraction keeps label photos strictly on your device
+              Bottle photos never leave your phone — everything is read right on your device
             </li>
             <li class="flex items-center gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs">✓</span>
-              Verified via FDA NDC &amp; Verified via NPI badges for high-confidence imports
+              Automatically catches worn-label typos and fills in your doctor's office phone number
             </li>
             <li class="flex items-center gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs">✓</span>
-              Optional Smart AI Cleanup strips names, phones &amp; Rx #s before US-resident processing
+              Optional one-tap smart cleanup hides your name, address &amp; Rx number before tidying messy text
             </li>
           </ul>
         </div>
         <div class="lg:col-span-6 flex justify-center order-1 lg:order-2">
           <div class="w-[280px] sm:w-[310px] rounded-[40px] p-2.5 bg-slate-900 shadow-xl">
-            <img src="/screenshots/03_medications.png" alt="Medication Schedules & Scanner" class="rounded-[32px] w-full" />
+            <img src="/screenshots/03_medications.png" alt="HealthChrono Medication List and Scanner" class="rounded-[32px] w-full" />
           </div>
         </div>
       </div>
 
-      <!-- Feature 2: ADA Refill Center & Call-In Rx -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-24">
+      <!-- Feature 2: Easy Refill Center -->
+      <div id="refills" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-24 scroll-mt-24">
         <div class="lg:col-span-6 flex justify-center order-1">
           <div class="w-[280px] sm:w-[310px] rounded-[40px] p-2.5 bg-slate-900 shadow-xl">
-            <img src="/screenshots/06_refill_center.png" alt="HealthChrono ADA Refill Center" class="rounded-[32px] w-full" />
+            <img src="/screenshots/06_refill_center.png" alt="HealthChrono Easy Refill Screen" class="rounded-[32px] w-full" />
           </div>
         </div>
         <div class="lg:col-span-6 space-y-6 order-2">
@@ -179,67 +226,67 @@ import Layout from '../layouts/Layout.astro';
             ☎️
           </div>
           <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 font-heading">
-            ADA-Accessible Refill Center Built for Real Pharmacy Calls
+            Call In Refills Without Squinting at the Bottle
           </h3>
           <p class="text-slate-600 leading-relaxed">
-            No squinting at tiny bottles while on hold with an automated pharmacy phone tree. Prescriptions are grouped cleanly by pharmacy with giant high-contrast selectable Rx numbers, 56dp Call Pharmacy buttons, Calls-to-Prescriber highlights at 0 refills left, pharmacy map directions, and 1-tap Mark Refilled tracking.
+            No more digging through cabinets while on hold with an automated pharmacy phone system. Your prescriptions are grouped by pharmacy with oversized, easy-to-read Rx numbers, huge Call Pharmacy buttons, and alerts when you're down to 0 refills so you know to call your doctor.
           </p>
           <ul class="space-y-3 text-sm text-slate-700 font-medium">
             <li class="flex items-center gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs">✓</span>
-              Captures fill date, next refill date, expiration date, pill imprint &amp; auxiliary warnings
+              Keeps track of fill dates, refill dates, expiration dates, pill descriptions &amp; bottle warnings
             </li>
             <li class="flex items-center gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs">✓</span>
-              Live pharmacy &amp; CMS NPI prescriber autocomplete saves repeat entry
+              Remembers your pharmacy &amp; prescriber details so you don't have to re-type them
             </li>
             <li class="flex items-center gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs">✓</span>
-              Share formatted Rx pickup summaries or tap once to decrement remaining refills
+              Get directions to your pharmacy, mark a refill picked up in 1 tap, or text a pickup list to family
             </li>
           </ul>
         </div>
       </div>
 
-      <!-- Feature 3: GLP-1 Rotation, Complex Schedules & Symptom Logger -->
+      <!-- Feature 3: Flexible Schedules, Shots & Symptom Diary -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-24">
         <div class="lg:col-span-6 space-y-6 order-2 lg:order-1">
           <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-xl">
             🩺
           </div>
           <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 font-heading">
-            Flexible Regimens, GLP-1 Site Rotation &amp; Rapid Symptom Logs
+            Schedules That Fit Real Life — Plus a Simple Symptom Diary
           </h3>
           <p class="text-slate-600 leading-relaxed">
-            Whether you take morning thyroid pills, alternate weekly injections between left and right abdomen, pause a temporary course, or track breakthrough flare-ups with PRN meds—HealthChrono keeps your symptom diary and medication log side by side.
+            Whether you take morning vitamins, alternate weekly shots between your left and right side, pause a medication temporarily, or log occasional headaches and flare-ups, HealthChrono keeps your meds and how you feel together in one timeline.
           </p>
           <ul class="space-y-3 text-sm text-slate-700 font-medium">
             <li class="flex items-center gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs">✓</span>
-              Weekly, monthly (days 1–31 &amp; Last Day of Month), custom N-day intervals, PRN &amp; pause toggles
+              Daily, multiple times a day, specific weekdays, monthly, "every few days," as-needed &amp; pause anytime
             </li>
             <li class="flex items-center gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs">✓</span>
-              GLP-1 &amp; peptide injection site rotation (1-tap Switch Side / alternating cues)
+              Easy injection site rotation for weekly shots (tells you left vs. right stomach, thigh, or arm)
             </li>
             <li class="flex items-center gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs">✓</span>
-              1–5 clinical symptom severity, body locations, categories &amp; instant search
+              Quick 1–5 symptom check-ins with body spots, notes &amp; instant search
             </li>
           </ul>
         </div>
         <div class="lg:col-span-6 flex justify-center order-1 lg:order-2">
           <div class="w-[280px] sm:w-[310px] rounded-[40px] p-2.5 bg-slate-900 shadow-xl">
-            <img src="/screenshots/02_symptoms.png" alt="Symptom Tracking & History" class="rounded-[32px] w-full" />
+            <img src="/screenshots/02_symptoms.png" alt="HealthChrono Symptom Diary Screen" class="rounded-[32px] w-full" />
           </div>
         </div>
       </div>
 
-      <!-- Feature 4: Clinical PDF Reports & Visual Trends -->
-      <div id="clinical-reports" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <!-- Feature 4: Doctor Visit Summaries & Trends -->
+      <div id="clinical-reports" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center scroll-mt-24">
         <div class="lg:col-span-6 flex justify-center order-1">
           <div class="w-[280px] sm:w-[310px] rounded-[40px] p-2.5 bg-slate-900 shadow-xl">
-            <img src="/screenshots/04_clinical_report.png" alt="Clinical PDF Report & Trends" class="rounded-[32px] w-full" />
+            <img src="/screenshots/04_clinical_report.png" alt="HealthChrono Trends and Doctor Visit PDF" class="rounded-[32px] w-full" />
           </div>
         </div>
         <div class="lg:col-span-6 space-y-6 order-2">
@@ -247,23 +294,23 @@ import Layout from '../layouts/Layout.astro';
             📊
           </div>
           <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 font-heading">
-            Visual Adherence Charts &amp; Physician-Ready PDF Briefs
+            Walk Into Doctor Visits Knowing What to Say
           </h3>
           <p class="text-slate-600 leading-relaxed">
-            Doctors have minutes per visit. HealthChrono distills weeks of doses, PRN episodes, pharmacy metadata, and symptom severity into interactive charts, US-resident PII-scrubbed AI summaries, and crisp printable PDF, CSV, or JSON exports.
+            When your doctor asks, "How have the last few weeks been?" you don't have to guess. HealthChrono turns your check-ins into clean charts and a 1-tap printable report you can show on your screen, print out, or upload to your patient portal.
           </p>
           <ul class="space-y-3 text-sm text-slate-700 font-medium">
             <li class="flex items-center gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs">✓</span>
-              Filter exports cleanly across 7-day, 30-day, or custom clinical intervals
+              Pick the exact dates you want to share — past 7 days, 30 days, or a custom range
             </li>
             <li class="flex items-center gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs">✓</span>
-              Multi-provider US AI failover summarizes patterns after removing patient identifiers
+              Optional AI visit recap summarizes your trends in plain language without sharing your name
             </li>
             <li class="flex items-center gap-3">
               <span class="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs">✓</span>
-              Full PDF, CSV, and structured JSON data portability anytime
+              Export everything anytime as a clean PDF, spreadsheet (CSV), or backup file
             </li>
           </ul>
         </div>
@@ -272,12 +319,12 @@ import Layout from '../layouts/Layout.astro';
   </section>
 
   <!-- PRICING SECTION -->
-  <section id="pricing" class="py-24 bg-slate-50 border-y border-slate-200">
+  <section id="pricing" class="py-24 bg-slate-50 border-y border-slate-200 scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
         <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-600">Simple, Honest Pricing</h2>
-        <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-heading">Half the Price. Twice the Clinical Utility.</p>
-        <p class="text-base text-slate-600">Start free offline, or unlock unlimited cloud sync, AI clinical briefs, and physician PDF exports with a 7-day free trial.</p>
+        <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-heading">Start Free Forever. Upgrade Only If You Want More.</p>
+        <p class="text-base text-slate-600">Daily tracking, pill reminders, bottle scanning, and refills are built right into the free app. Try Pro free for 7 days if you want cloud sync, smart summaries, and printable visit reports.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
@@ -289,11 +336,11 @@ import Layout from '../layouts/Layout.astro';
               <span class="text-4xl font-extrabold text-slate-900 font-heading">$4.99</span>
               <span class="text-sm text-slate-500">/ month</span>
             </div>
-            <p class="mt-3 text-sm text-slate-600">Full access to AI clinical summaries, multi-format doctor exports, and encrypted cloud sync.</p>
+            <p class="mt-3 text-sm text-slate-600">Great if you want smart visit summaries, printable doctor reports, and automatic backups month by month.</p>
             <ul class="mt-6 space-y-2.5 text-sm text-slate-700">
-              <li>✓ Unlimited bottle OCR &amp; FDA/NPI lookups</li>
-              <li>✓ Clinical PDF, CSV &amp; JSON reports</li>
-              <li>✓ US-resident AI symptom briefs</li>
+              <li>✓ Unlimited bottle scanning &amp; quick lookups</li>
+              <li>✓ Printable PDF, CSV &amp; backup exports</li>
+              <li>✓ Plain-English AI visit summaries</li>
             </ul>
           </div>
           <a href="#download" class="mt-8 block text-center px-5 py-3 rounded-xl border border-slate-300 font-semibold text-sm text-slate-900 hover:bg-slate-50 transition-colors">
@@ -312,11 +359,11 @@ import Layout from '../layouts/Layout.astro';
               <span class="text-4xl font-extrabold text-white font-heading">$34.99</span>
               <span class="text-sm text-slate-300">/ year ($2.91/mo)</span>
             </div>
-            <p class="mt-3 text-sm text-slate-300">Includes a 7-day free trial. Complete personal health record tracking for the price of one co-pay.</p>
+            <p class="mt-3 text-sm text-slate-300">Includes a 7-day free trial. A full year of calm, organized health tracking for less than one co-pay.</p>
             <ul class="mt-6 space-y-2.5 text-sm text-slate-200">
               <li>✓ Everything in Monthly Pro</li>
-              <li>✓ 7-day risk-free trial on iOS &amp; Android</li>
-              <li>✓ Private multi-device sync &amp; backups</li>
+              <li>✓ 7-day risk-free trial on iPhone &amp; Android</li>
+              <li>✓ Private sync across your devices</li>
             </ul>
           </div>
           <a href="#download" class="mt-8 block text-center px-5 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 font-bold text-sm text-slate-950 transition-colors">
@@ -332,11 +379,11 @@ import Layout from '../layouts/Layout.astro';
               <span class="text-4xl font-extrabold text-slate-900 font-heading">$89.99</span>
               <span class="text-sm text-slate-500">one-time</span>
             </div>
-            <p class="mt-3 text-sm text-slate-600">Pay once, keep Pro features forever—ideal for lifelong chronic condition or hormone protocol management.</p>
+            <p class="mt-3 text-sm text-slate-600">Hate monthly subscriptions? Pay once and keep every Pro feature unlocked for good.</p>
             <ul class="mt-6 space-y-2.5 text-sm text-slate-700">
-              <li>✓ No recurring subscription fees</li>
-              <li>✓ Every future Pro analytics upgrade</li>
-              <li>✓ Core Free tracker always remains $0</li>
+              <li>✓ No monthly or yearly bills ever</li>
+              <li>✓ Includes future Pro tools &amp; updates</li>
+              <li>✓ Core everyday tracker stays free forever</li>
             </ul>
           </div>
           <a href="#download" class="mt-8 block text-center px-5 py-3 rounded-xl border border-slate-300 font-semibold text-sm text-slate-900 hover:bg-slate-50 transition-colors">
@@ -348,15 +395,15 @@ import Layout from '../layouts/Layout.astro';
   </section>
 
   <!-- SECURITY & PRIVACY SECTION -->
-  <section id="security" class="py-24 bg-slate-900 text-white relative overflow-hidden">
+  <section id="security" class="py-24 bg-slate-900 text-white relative overflow-hidden scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-        <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-400">Zero-Compromise Security</h2>
+        <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-400">Built for Trust</h2>
         <p class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white font-heading">
-          Your Personal Health Data Belongs to You. Period.
+          Your Health Is Personal. We Keep It That Way.
         </p>
         <p class="text-base text-slate-400 leading-relaxed">
-          We never monetize your symptoms or prescriptions. Every architectural decision balances seamless cross-device access with strict data minimization.
+          We never show ads, never sell your information, and never upload photos of your pill bottles. You choose what gets backed up and can wipe everything in one tap.
         </p>
       </div>
 
@@ -365,9 +412,9 @@ import Layout from '../layouts/Layout.astro';
           <div class="w-12 h-12 rounded-xl bg-emerald-900/60 border border-emerald-500/30 text-emerald-400 flex items-center justify-center text-xl">
             🔒
           </div>
-          <h3 class="text-xl font-bold text-white font-heading">On-Device Bottle OCR</h3>
+          <h3 class="text-xl font-bold text-white font-heading">Bottle Photos Stay on Your Phone</h3>
           <p class="text-sm text-slate-400 leading-relaxed">
-            Bottle images stay on your iPhone or Android device for local text recognition. Only anonymous NDC/NPI codes or PII-scrubbed text leave your device when requested.
+            When you scan a prescription bottle, your phone reads the text right on the device — the photo is never uploaded to our servers.
           </p>
         </div>
 
@@ -375,9 +422,9 @@ import Layout from '../layouts/Layout.astro';
           <div class="w-12 h-12 rounded-xl bg-teal-900/60 border border-teal-500/30 text-teal-400 flex items-center justify-center text-xl">
             🛡️
           </div>
-          <h3 class="text-xl font-bold text-white font-heading">Biometric Lock &amp; RLS Cloud</h3>
+          <h3 class="text-xl font-bold text-white font-heading">Face ID Lock &amp; Private Backups</h3>
           <p class="text-sm text-slate-400 leading-relaxed">
-            Guard local logs with Face ID, Touch ID, or device biometrics. Private cloud sync runs over TLS with strict database row-level isolation.
+            Lock the app with Face ID, Touch ID, or your device passcode. Your saved meds and symptom notes travel over encrypted connections into your own private account.
           </p>
         </div>
 
@@ -385,14 +432,38 @@ import Layout from '../layouts/Layout.astro';
           <div class="w-12 h-12 rounded-xl bg-emerald-900/60 border border-emerald-500/30 text-emerald-400 flex items-center justify-center text-xl">
             🚫
           </div>
-          <h3 class="text-xl font-bold text-white font-heading">Zero Advertising &amp; Instant Purge</h3>
+          <h3 class="text-xl font-bold text-white font-heading">No Ads &amp; 1-Tap Delete Anytime</h3>
           <p class="text-sm text-slate-400 leading-relaxed">
-            Zero behavioral ad trackers and zero data brokers. Export your entire history or trigger permanent 1-tap account deletion anytime.
+            Zero ad networks and zero data brokers. Take a copy of your entire history whenever you want, or permanently delete your account in seconds.
           </p>
         </div>
       </div>
 
-      <div class="mt-12 text-center">
+      <!-- Transparent Under-the-Hood Technical Disclosure -->
+      <div class="mt-12 max-w-4xl mx-auto">
+        <details class="group bg-slate-800/60 border border-slate-700 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden">
+          <summary class="flex items-center justify-between cursor-pointer text-sm font-semibold text-slate-200 hover:text-white transition-colors">
+            <span>Under the Hood: Data Sources, Security &amp; Technology Details</span>
+            <span class="ml-4 flex-shrink-0 text-emerald-400 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <div class="mt-4 pt-4 border-t border-slate-700/80 text-xs sm:text-sm text-slate-300 leading-relaxed space-y-3">
+            <p>
+              <strong class="text-white">On-Device Bottle Reading:</strong> HealthChrono uses Apple Vision (iOS) and Google ML Kit (Android) locally on your device to read prescription label text without uploading bottle images.
+            </p>
+            <p>
+              <strong class="text-white">Public Medication &amp; Doctor Lookups:</strong> To double-check drug strengths and fill in clinic phone numbers, the app queries only public, non-identifying US government registries: the FDA National Drug Code Directory (openFDA NDC), the National Library of Medicine (RxTerms / PubChem), and the CMS NPPES NPI Registry.
+            </p>
+            <p>
+              <strong class="text-white">Optional AI Features:</strong> Smart Bottle Text Cleanup and AI Visit Summaries only run when you explicitly turn them on or tap them. Before sending text to US-resident AI providers, HealthChrono strips your name, phone numbers, street addresses, and Rx numbers on your device first.
+            </p>
+            <p>
+              <strong class="text-white">Storage, Sync &amp; Accounts:</strong> Data is saved locally first (SQLite &amp; MMKV) so the app works offline, and syncs over TLS to Supabase PostgreSQL protected by per-user Row-Level Security (RLS). Sign-in is handled by Clerk, in-app purchases by RevenueCat, and anonymized crash logs by Sentry — with zero advertising SDKs.
+            </p>
+          </div>
+        </details>
+      </div>
+
+      <div class="mt-10 text-center">
         <a href="/privacy" class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
           Read our complete Privacy Policy &rarr;
         </a>
@@ -404,54 +475,54 @@ import Layout from '../layouts/Layout.astro';
   <section class="py-24 bg-slate-50 border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
-        <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-600">Interface Gallery</h2>
-        <p class="text-3xl font-extrabold text-slate-900 font-heading">Crafted for Clarity and Speed</p>
-        <p class="text-sm text-slate-600">Explore authentic captures from HealthChrono v1.6.9.</p>
+        <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-600">Take a Look Inside</h2>
+        <p class="text-3xl font-extrabold text-slate-900 font-heading">Clean, Calm &amp; Easy to Read</p>
+        <p class="text-sm text-slate-600">Real screenshots straight from the HealthChrono app (v1.6.9).</p>
       </div>
 
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-5">
         <div class="space-y-3 text-center">
           <div class="rounded-3xl p-2 bg-slate-900 shadow-md">
-            <img src="/screenshots/01_dashboard.png" alt="Today Dose Hub" class="rounded-2xl w-full" />
+            <img src="/screenshots/01_dashboard.png" alt="Today's Meds Screen" class="rounded-2xl w-full" />
           </div>
-          <p class="text-xs font-bold text-slate-700">1. Today Hub</p>
+          <p class="text-xs font-bold text-slate-700">1. Today's Meds</p>
         </div>
         <div class="space-y-3 text-center">
           <div class="rounded-3xl p-2 bg-slate-900 shadow-md">
-            <img src="/screenshots/02_symptoms.png" alt="Symptom Logger" class="rounded-2xl w-full" />
+            <img src="/screenshots/02_symptoms.png" alt="Symptom Diary Screen" class="rounded-2xl w-full" />
           </div>
-          <p class="text-xs font-bold text-slate-700">2. Symptoms</p>
+          <p class="text-xs font-bold text-slate-700">2. Symptom Diary</p>
         </div>
         <div class="space-y-3 text-center">
           <div class="rounded-3xl p-2 bg-slate-900 shadow-md">
-            <img src="/screenshots/03_medications.png" alt="Medications & Scanner" class="rounded-2xl w-full" />
+            <img src="/screenshots/03_medications.png" alt="My Medications Screen" class="rounded-2xl w-full" />
           </div>
-          <p class="text-xs font-bold text-slate-700">3. Medications</p>
+          <p class="text-xs font-bold text-slate-700">3. My Medications</p>
         </div>
         <div class="space-y-3 text-center">
           <div class="rounded-3xl p-2 bg-slate-900 shadow-md">
-            <img src="/screenshots/06_refill_center.png" alt="ADA Refill Center" class="rounded-2xl w-full" />
+            <img src="/screenshots/06_refill_center.png" alt="Easy Refills Screen" class="rounded-2xl w-full" />
           </div>
-          <p class="text-xs font-bold text-slate-700">4. Refill Center</p>
+          <p class="text-xs font-bold text-slate-700">4. Easy Refills</p>
         </div>
         <div class="space-y-3 text-center">
           <div class="rounded-3xl p-2 bg-slate-900 shadow-md">
-            <img src="/screenshots/04_clinical_report.png" alt="Insights & Clinical PDF" class="rounded-2xl w-full" />
+            <img src="/screenshots/04_clinical_report.png" alt="Trends and Doctor Summary Screen" class="rounded-2xl w-full" />
           </div>
-          <p class="text-xs font-bold text-slate-700">5. Insights &amp; PDF</p>
+          <p class="text-xs font-bold text-slate-700">5. Trends &amp; Summary</p>
         </div>
         <div class="space-y-3 text-center">
           <div class="rounded-3xl p-2 bg-slate-900 shadow-md">
-            <img src="/screenshots/05_premium_upgrade.png" alt="HealthChrono Pro Plans" class="rounded-2xl w-full" />
+            <img src="/screenshots/05_premium_upgrade.png" alt="Free and Pro Plans Screen" class="rounded-2xl w-full" />
           </div>
-          <p class="text-xs font-bold text-slate-700">6. Pro Plans</p>
+          <p class="text-xs font-bold text-slate-700">6. Free &amp; Pro</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- FAQ SECTION -->
-  <section id="faq" class="py-24 bg-white">
+  <section id="faq" class="py-24 bg-white scroll-mt-24">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-16 space-y-3">
         <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-600">Got Questions?</h2>
@@ -461,31 +532,41 @@ import Layout from '../layouts/Layout.astro';
       <div class="space-y-6">
         <details class="group bg-slate-50 border border-slate-200 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden">
           <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-base">
-            <span>How does pill bottle scanning keep my privacy intact?</span>
+            <span>What makes HealthChrono different from other pill reminder apps?</span>
             <span class="ml-4 flex-shrink-0 text-slate-400 group-open:rotate-180 transition-transform">▼</span>
           </summary>
           <p class="mt-4 text-sm text-slate-600 leading-relaxed">
-            On-device Apple Vision / Google ML Kit extracts text straight from your phone camera—photos never leave your device. HealthChrono only sends non-identifying drug NDC codes to openFDA or clinician names to the public CMS NPPES NPI Registry, and if you opt into Smart AI Cleanup, your name, phone numbers, address, and Rx number are stripped first before calling US-resident servers.
+            Most apps either bombard you with ads, lock basic schedules behind high subscriptions, or make you type everything off tiny pill bottles by hand. HealthChrono scans curved bottles right on your phone, tracks both medications and symptoms together, includes an oversized one-tap Refill Center for calling your pharmacy, handles weekly shot site rotation, and never sells your data.
           </p>
         </details>
 
         <details class="group bg-slate-50 border border-slate-200 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden">
           <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-base">
-            <span>Does HealthChrono work without an internet connection?</span>
+            <span>Where does my data go when I scan a pill bottle or use optional AI?</span>
             <span class="ml-4 flex-shrink-0 text-slate-400 group-open:rotate-180 transition-transform">▼</span>
           </summary>
           <p class="mt-4 text-sm text-slate-600 leading-relaxed">
-            Yes. HealthChrono uses an offline-first architecture so symptom logging, dose checklists, reminders, and local OCR parsing continue working on airplanes or in clinics without signal, then synchronize automatically once you are back online.
+            Your phone reads the bottle label right on your device — photos never leave your phone. To help fill in accurate drug names and clinic phone numbers, the app checks only public government medication and doctor directories (openFDA and CMS NPPES) without sending who you are. If you choose to turn on optional AI cleanup or visit summaries, your name, phone numbers, address, and Rx number are stripped off on your phone first before sending anything to US-based servers.
           </p>
         </details>
 
         <details class="group bg-slate-50 border border-slate-200 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden">
           <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-base">
-            <span>How do I share my reports with my doctor?</span>
+            <span>Does HealthChrono work without Wi-Fi or cell service?</span>
             <span class="ml-4 flex-shrink-0 text-slate-400 group-open:rotate-180 transition-transform">▼</span>
           </summary>
           <p class="mt-4 text-sm text-slate-600 leading-relaxed">
-            Open the <strong>Insights</strong> tab or <strong>Settings &gt; Export Data</strong>, choose your timeframe (e.g., past 30 days), and tap <em>Generate Clinical PDF</em>. You can print, email, or upload the report straight to your clinic portal.
+            Yes. Everything you log is saved on your phone first, so reminders, check-offs, symptom notes, and bottle scanning keep working on airplanes, in basements, or in exam rooms with weak signal. Whenever you're back online, it backs up automatically.
+          </p>
+        </details>
+
+        <details class="group bg-slate-50 border border-slate-200 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-base">
+            <span>How do I bring a summary to my doctor appointment?</span>
+            <span class="ml-4 flex-shrink-0 text-slate-400 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="mt-4 text-sm text-slate-600 leading-relaxed">
+            Open the <strong>Insights</strong> tab or go to <strong>Settings &gt; Export Data</strong>, choose the dates you want (like the last 7 or 30 days), and tap to create a PDF summary. You can show it right on your phone, print a copy, or send it to your clinic portal.
           </p>
         </details>
 
@@ -495,7 +576,7 @@ import Layout from '../layouts/Layout.astro';
             <span class="ml-4 flex-shrink-0 text-slate-400 group-open:rotate-180 transition-transform">▼</span>
           </summary>
           <p class="mt-4 text-sm text-slate-600 leading-relaxed">
-            Go to <strong>Settings &gt; Data Management &gt; Delete Account</strong> inside the app to permanently wipe your local and cloud records immediately, or use our <a href="/delete-data" class="text-emerald-600 font-semibold underline">Data Deletion Portal</a> or email <a href="mailto:info@drit.ninja" class="text-emerald-600 font-semibold underline">info@drit.ninja</a>.
+            Go to <strong>Settings &gt; Data Management &gt; Delete Account</strong> inside the app to permanently erase your local and cloud records right away, use our <a href="/delete-data" class="text-emerald-600 font-semibold underline">Data Deletion Page</a>, or email <a href="mailto:healthchrono@drit.ninja" class="text-emerald-600 font-semibold underline">healthchrono@drit.ninja</a>.
           </p>
         </details>
       </div>
@@ -503,13 +584,13 @@ import Layout from '../layouts/Layout.astro';
   </section>
 
   <!-- CTA DOWNLOAD BANNER -->
-  <section id="download" class="py-20 bg-gradient-to-r from-emerald-800 to-teal-900 text-white text-center">
+  <section id="download" class="py-20 bg-gradient-to-r from-emerald-800 to-teal-900 text-white text-center scroll-mt-24">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
       <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight font-heading">
-        Walk Into Your Next Appointment Fully Prepared
+        Feel More in Control of Your Health — Every Day
       </h2>
       <p class="text-base sm:text-lg text-emerald-100 max-w-2xl mx-auto leading-relaxed">
-        Download HealthChrono on iOS and Android to scan prescription labels in seconds, stay ahead of refills, rotate injection sites cleanly, and own your clinical timeline.
+        Download HealthChrono on iPhone and Android to scan pill bottles in seconds, stay ahead of refills, rotate weekly shots easily, and always know how things are going before your next appointment.
       </p>
 
       <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -535,7 +616,7 @@ import Layout from '../layouts/Layout.astro';
       </div>
 
       <div class="pt-6 text-xs text-emerald-200">
-        Free Core forever &bull; Pro from $2.91/mo (billed annually) &bull; Support: <a href="mailto:info@drit.ninja" class="underline font-semibold hover:text-white">info@drit.ninja</a>
+        Free forever to start &bull; Pro from $2.91/mo (billed yearly) &bull; Support: <a href="mailto:healthchrono@drit.ninja" class="underline font-semibold hover:text-white">healthchrono@drit.ninja</a>
       </div>
     </div>
   </section>

@@ -9,7 +9,7 @@ Official marketing website, legal compliance hub, and support portal for **Healt
 - **Deployment Adapter:** [`@astrojs/netlify`](https://docs.astro.build/en/guides/integrations-guide/netlify/)
 - **Hosting & CDN:** Netlify (`healthchrono-web` project under team `Dr IT - The IT Ninjas`)
 - **DNS & CDN Edge:** Cloudflare (`gethealthchrono.com`)
-- **Support Backend:** Netlify Forms routed automatically to `info@drit.ninja`
+- **Support Backend:** Resend-backed Astro SSR `/api/support` handler routed automatically to `healthchrono@drit.ninja`
 
 ## Routes & Pages
 
@@ -18,7 +18,7 @@ Official marketing website, legal compliance hub, and support portal for **Healt
 | `/` | Landing page, hero, feature breakdown, interactive mobile gallery, FAQ | Marketing, App Store & Google Play badges |
 | `/privacy` | Full Privacy Policy | GDPR, CCPA/CPRA, FTC Health Breach Rule, Washington My Health My Data |
 | `/terms` | Terms of Service & Medical Disclaimer | Informational tracking terms, App Store subscription terms |
-| `/support` | Customer support ticket form & contact info | Netlify Forms enabled, forwarded to `info@drit.ninja` |
+| `/support` | Customer support ticket form & contact info | Resend `/api/support` SSR handler routed to `healthchrono@drit.ninja` |
 | `/support-success` | Confirmation screen after submitting support ticket | User confirmation & expectations |
 | `/delete-data` | Account & Data Deletion Portal | Google Play Data Safety & Apple Account Deletion compliance |
 | `/404` | Custom branded error page | Fallback navigation |
