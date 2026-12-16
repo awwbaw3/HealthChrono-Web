@@ -8,7 +8,7 @@ interface Props {
 
 const {
   title,
-  description = "HealthChrono is your intelligent personal health companion. Effortlessly log symptoms, track medication regimens, set dose timers, and generate physician-ready clinical summaries.",
+  description = "HealthChrono is your private, offline-first medication manager, prescription bottle scanner, and symptom diary built to turn daily health logs into physician-ready clarity.",
   ogImage = "/feature-graphic.png",
   canonicalPath = Astro.url.pathname,
 } = Astro.props;
@@ -64,7 +64,7 @@ const socialImage = new URL(ogImage, siteUrl).href;
     <div class="bg-slate-900 text-slate-300 text-xs py-2 px-4 text-center border-b border-slate-800">
       <span class="inline-flex items-center gap-1.5 font-medium">
         <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        Zero-Knowledge Local Storage &bull; End-to-End Encrypted Cloud Sync &bull; Biometric Device Lock
+        On-Device Pill Bottle OCR &bull; FDA + CMS NPI Verified &bull; Offline-First &amp; Private
       </span>
     </div>
 
@@ -155,11 +155,11 @@ const socialImage = new URL(ogImage, siteUrl).href;
           <div>
             <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-200 mb-4">Product</h3>
             <ul class="space-y-2.5 text-sm">
-              <li><a href="/#features" class="hover:text-white transition-colors">Symptom Tracking</a></li>
-              <li><a href="/#features" class="hover:text-white transition-colors">Medication Management</a></li>
+              <li><a href="/#features" class="hover:text-white transition-colors">Rx Bottle Scanner</a></li>
+              <li><a href="/#features" class="hover:text-white transition-colors">ADA Refill Center</a></li>
               <li><a href="/#clinical-reports" class="hover:text-white transition-colors">Clinical PDF Reports</a></li>
-              <li><a href="/#security" class="hover:text-white transition-colors">AES-256 Encryption</a></li>
-              <li><a href="/#download" class="hover:text-white transition-colors">App Store & Google Play</a></li>
+              <li><a href="/#pricing" class="hover:text-white transition-colors">Pro &amp; Free Plans</a></li>
+              <li><a href="/#security" class="hover:text-white transition-colors">Biometric Privacy</a></li>
             </ul>
           </div>
 

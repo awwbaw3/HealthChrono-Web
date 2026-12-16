@@ -27,19 +27,21 @@ import Layout from '../layouts/Layout.astro';
           <div class="mb-8">
             <h2 class="text-2xl font-bold text-slate-900 font-heading">Submit a Support Ticket</h2>
             <p class="text-sm text-slate-600 mt-1">
-              Fill out the form below. Notifications are delivered directly to our support engineering desk at <span class="font-semibold text-emerald-700">info@drit.ninja</span>.
+              Fill out the form below. Tickets are dispatched immediately via Resend to <span class="font-semibold text-emerald-700">info@drit.ninja</span> with an email receipt sent to your inbox.
             </p>
           </div>
 
-          <!-- Netlify Forms Configuration -->
           <form 
-            name="support" 
+            id="support-form"
+            action="/api/support" 
             method="POST" 
-            data-netlify="true" 
-            action="/support-success" 
             class="space-y-6"
           >
-            <input type="hidden" name="form-name" value="support" />
+            <input type="hidden" name="formType" value="support" />
+            <div class="hidden" aria-hidden="true">
+              <label for="website">Website</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+            </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div>
@@ -134,13 +136,50 @@ import Layout from '../layouts/Layout.astro';
               ></textarea>
             </div>
 
+            <div id="support-error" class="hidden rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800"></div>
+
             <button 
+              id="support-submit"
               type="submit" 
-              class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 rounded-xl font-semibold text-white bg-emerald-600 hover:bg-emerald-700 shadow-md hover:shadow-lg transition-all"
+              class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 rounded-xl font-semibold text-white bg-emerald-600 hover:bg-emerald-700 shadow-md hover:shadow-lg transition-all disabled:opacity-60"
             >
               Send Support Request
             </button>
           </form>
+
+          <script>
+            const form = document.getElementById('support-form');
+            const submitBtn = document.getElementById('support-submit');
+            const errBox = document.getElementById('support-error');
+            if (form && submitBtn && errBox) {
+              form.addEventListener('submit', async (event) => {
+                event.preventDefault();
+                errBox.classList.add('hidden');
+                errBox.textContent = '';
+                submitBtn.setAttribute('disabled', 'true');
+                const originalLabel = submitBtn.textContent;
+                submitBtn.textContent = 'Sending...';
+                try {
+                  const res = await fetch('/api/support', {
+                    method: 'POST',
+                    headers: { Accept: 'application/json' },
+                    body: new FormData(form),
+                  });
+                  const json = await res.json().catch(() => ({}));
+                  if (!res.ok || !json.ok) {
+                    throw new Error(json.error || 'Unable to send support ticket.');
+                  }
+                  window.location.href = '/support-success';
+                } catch (err) {
+                  errBox.textContent =
+                    err instanceof Error ? err.message : 'Unable to send support ticket.';
+                  errBox.classList.remove('hidden');
+                  submitBtn.removeAttribute('disabled');
+                  submitBtn.textContent = originalLabel || 'Send Support Request';
+                }
+              });
+            }
+          </script>
         </div>
 
         <!-- Right Column: Direct Info & Quick Guides -->
