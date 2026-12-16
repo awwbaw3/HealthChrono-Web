@@ -35,7 +35,7 @@ import Layout from '../layouts/Layout.astro';
           </p>
           <ol class="list-decimal pl-6 space-y-3 text-sm text-slate-800 font-medium">
             <li>Open the <strong>HealthChrono</strong> mobile app on your iPhone or Android device.</li>
-            <li>Tap the <strong>Settings</strong> tab in the bottom navigation bar.</li>
+            <li>Tap the <strong>Settings</strong> gear icon in the top-right corner of any tab.</li>
             <li>Select <strong>Data Management</strong>.</li>
             <li>Scroll to the bottom of the screen and tap <strong class="text-rose-600">Delete Account &amp; All Data</strong>.</li>
             <li>Confirm the prompt. Your local database is wiped clean, and an automated purge signal is transmitted to erase your cloud account records immediately.</li>
@@ -50,27 +50,83 @@ import Layout from '../layouts/Layout.astro';
             </span>
             <h2 class="text-2xl font-bold text-slate-900 font-heading m-0">Web &amp; Email Deletion Request</h2>
           </div>
-          <p class="text-sm text-slate-600 mb-4">
-            If you have uninstalled the application or no longer have access to your mobile device, our support team can manually process your deletion request:
+          <p class="text-sm text-slate-600 mb-6">
+            If you have uninstalled the application or no longer have access to your mobile device, submit a verified deletion request below (dispatched via Resend to <span class="font-semibold text-emerald-700">info@drit.ninja</span> with an instant email receipt) or email us directly:
           </p>
-          <div class="space-y-4">
+          <div class="space-y-6">
+            <form
+              id="deletion-form"
+              action="/api/support"
+              method="POST"
+              class="bg-white p-6 rounded-2xl border border-slate-200 space-y-4"
+            >
+              <input type="hidden" name="formType" value="deletion" />
+              <input type="hidden" name="topic" value="Data Deletion" />
+              <input type="hidden" name="subject" value="Account and Data Deletion Request" />
+              <div class="hidden" aria-hidden="true">
+                <label for="del-website">Website</label>
+                <input type="text" id="del-website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="del-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                  <input id="del-name" name="name" type="text" required placeholder="Jane Doe" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+                </div>
+                <div>
+                  <label for="del-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Registered Email *</label>
+                  <input id="del-email" name="email" type="email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+                </div>
+              </div>
+              <div>
+                <label for="del-message" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Confirmation Details *</label>
+                <textarea id="del-message" name="message" rows="3" required placeholder="Please permanently delete my HealthChrono account and all associated cloud health records." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
+              </div>
+              <div id="del-error" class="hidden rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2.5 text-sm text-rose-800"></div>
+              <button id="del-submit" type="submit" class="inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold text-sm text-white bg-slate-900 hover:bg-slate-800 transition-colors disabled:opacity-60">
+                Submit Deletion Request
+              </button>
+            </form>
+
+            <script>
+              const delForm = document.getElementById('deletion-form');
+              const delBtn = document.getElementById('del-submit');
+              const delErr = document.getElementById('del-error');
+              if (delForm && delBtn && delErr) {
+                delForm.addEventListener('submit', async (event) => {
+                  event.preventDefault();
+                  delErr.classList.add('hidden');
+                  delErr.textContent = '';
+                  delBtn.setAttribute('disabled', 'true');
+                  const original = delBtn.textContent;
+                  delBtn.textContent = 'Submitting...';
+                  try {
+                    const res = await fetch('/api/support', {
+                      method: 'POST',
+                      headers: { Accept: 'application/json' },
+                      body: new FormData(delForm),
+                    });
+                    const json = await res.json().catch(() => ({}));
+                    if (!res.ok || !json.ok) {
+                      throw new Error(json.error || 'Unable to submit request.');
+                    }
+                    window.location.href = '/support-success';
+                  } catch (err) {
+                    delErr.textContent =
+                      err instanceof Error ? err.message : 'Unable to submit request.';
+                    delErr.classList.remove('hidden');
+                    delBtn.removeAttribute('disabled');
+                    delBtn.textContent = original || 'Submit Deletion Request';
+                  }
+                });
+              }
+            </script>
+
             <div class="bg-white p-5 rounded-2xl border border-slate-200 text-sm">
-              <p class="font-bold text-slate-900 mb-1">Email Our Data Protection Team:</p>
-              <p class="text-slate-600 mb-2">
-                Send an email from the address registered with your account to:
-              </p>
+              <p class="font-bold text-slate-900 mb-1">Or Email Our Data Protection Team Directly:</p>
               <a href="mailto:info@drit.ninja?subject=Account%20and%20Data%20Deletion%20Request" class="text-base font-bold text-emerald-600 hover:underline">
                 info@drit.ninja
               </a>
-              <p class="text-xs text-slate-500 mt-2">
-                Subject line: <em>Account and Data Deletion Request</em><br />
-                Include your registered email address and confirmation that you wish to permanently purge all data.
-              </p>
             </div>
-
-            <p class="text-xs text-slate-500">
-              Alternatively, you can submit our <a href="/support" class="text-emerald-600 font-semibold underline">Support Ticket Form</a> selecting the category "Account / Data Deletion Request".
-            </p>
           </div>
         </section>
 

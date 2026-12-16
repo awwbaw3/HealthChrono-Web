@@ -4,7 +4,7 @@ import Layout from '../layouts/Layout.astro';
 
 <Layout 
   title="Privacy Policy | HealthChrono"
-  description="Learn how HealthChrono protects and encrypts your personal health data with zero-knowledge local storage, AES-256 encryption, and GDPR/CCPA compliance."
+  description="Learn how HealthChrono protects your health logs with offline-first local storage, biometric device lock, on-device bottle OCR, TLS-encrypted private sync, and GDPR/CCPA compliance."
 >
   <div class="bg-slate-900 text-white py-16 border-b border-slate-800">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -13,7 +13,7 @@ import Layout from '../layouts/Layout.astro';
       </div>
       <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight font-heading">HealthChrono Privacy Policy</h1>
       <p class="mt-3 text-slate-400 text-sm">
-        <strong>Last Updated:</strong> September 25, 2026 &bull; Effective Date: September 25, 2026
+        <strong>Last Updated:</strong> December 16, 2026 &bull; Effective Date: December 16, 2026
       </p>
     </div>
   </div>
@@ -25,7 +25,7 @@ import Layout from '../layouts/Layout.astro';
         <section class="bg-emerald-50/60 border border-emerald-200 rounded-2xl p-6 text-sm">
           <h2 class="text-emerald-900 font-bold text-base mb-2 font-heading">Our Privacy Pledge: No Ad Trackers, No Data Brokers</h2>
           <p class="text-emerald-800">
-            HealthChrono was built under the premise that health records belong solely to the individual. We do not sell your personal health data to third-party data brokers, insurers, or advertising networks. Your records are stored locally with AES-256 hardware encryption.
+            HealthChrono was built under the premise that health records belong solely to the individual. We do not sell or share your personal health data with advertisers, data brokers, or insurance networks. Bottle photos are processed on-device during scanning and never uploaded for regular users.
           </p>
         </section>
 
@@ -40,7 +40,7 @@ import Layout from '../layouts/Layout.astro';
           <h2 class="text-2xl font-bold text-slate-900 font-heading mb-3">2. Information We Collect</h2>
           <h3 class="text-lg font-semibold text-slate-900 mt-4 mb-2">2.1 Self-Reported Health Information</h3>
           <ul class="list-disc pl-5 space-y-1.5">
-            <li><strong>Symptom logs:</strong> Self-reported physical or mental symptoms, date/time stamps, severity levels rated on a 1–10 scale, and trigger notes.</li>
+            <li><strong>Symptom logs:</strong> Self-reported physical or mental symptoms, date/time stamps, severity levels rated on a 1–5 scale, body locations, and notes.</li>
             <li><strong>Medication regimens:</strong> Prescription drug names, dosage amounts, scheduled timing, dose frequency, and self-recorded dose adherence markers.</li>
             <li><strong>Physician reports:</strong> Custom date ranges and generated clinical PDF summaries formatted for discussion with your healthcare providers.</li>
           </ul>
@@ -70,24 +70,24 @@ import Layout from '../layouts/Layout.astro';
         </section>
 
         <section>
-          <h2 class="text-2xl font-bold text-slate-900 font-heading mb-3">4. Cryptographic Security & Local Storage</h2>
-          <p>We implement defense-in-depth security architecture:</p>
+          <h2 class="text-2xl font-bold text-slate-900 font-heading mb-3">4. Security Architecture, On-Device OCR &amp; Private Sync</h2>
+          <p>We implement defense-in-depth protections without overstating our architecture:</p>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
             <div class="border border-slate-200 rounded-xl p-4 bg-slate-50">
-              <h4 class="font-bold text-slate-900 mb-1 text-sm">Hardware-Backed Local Encryption</h4>
+              <h4 class="font-bold text-slate-900 mb-1 text-sm">Offline-First Local Storage &amp; On-Device OCR</h4>
               <p class="text-xs text-slate-600">
-                All records stored on your device are encrypted at rest with AES-256 utilizing platform-managed hardware keystores (iOS Keychain and Android KeyStore).
+                Symptoms, medications, and prescription bottle photos stay on your device for local parsing. Non-PII NDC/provider verification queries (openFDA &amp; CMS NPPES) never transmit patient identities or Rx numbers. Optional Smart AI Cleanup strips names, phones, addresses, and Rx numbers before sending redacted label text to US-resident AI endpoints.
               </p>
             </div>
             <div class="border border-slate-200 rounded-xl p-4 bg-slate-50">
-              <h4 class="font-bold text-slate-900 mb-1 text-sm">Transport Layer Security (TLS 1.3)</h4>
+              <h4 class="font-bold text-slate-900 mb-1 text-sm">TLS Encryption &amp; Row-Level Security</h4>
               <p class="text-xs text-slate-600">
-                All network transmissions between your device and our cloud backend are encrypted in transit using TLS 1.3 cryptographic protocols with modern cipher suites.
+                All network transmissions between your device and our cloud backend are protected in transit using TLS encryption, with strict Postgres Row-Level Security isolating your signed-in account records.
               </p>
             </div>
           </div>
           <p>
-            You can also configure the in-app <strong>Biometric Lock</strong> (Face ID, Touch ID, or biometric device lock) to prevent unauthorized local physical access to the application.
+            You can also enable the in-app <strong>Biometric Lock</strong> (Face ID, Touch ID, or device biometrics) to guard local access to your logs.
           </p>
         </section>
 
