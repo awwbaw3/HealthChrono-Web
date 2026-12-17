@@ -13,7 +13,7 @@ import Layout from '../layouts/Layout.astro';
       </div>
       <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight font-heading">HealthChrono Privacy Policy</h1>
       <p class="mt-3 text-slate-400 text-sm">
-        <strong>Last Updated:</strong> December 16, 2026 &bull; Effective Date: December 16, 2026 &bull; Updated for v1.8.0
+        <strong>Last Updated:</strong> December 17, 2026 &bull; Effective Date: December 17, 2026 &bull; Updated for v1.8.1
       </p>
     </div>
   </div>
@@ -40,9 +40,9 @@ import Layout from '../layouts/Layout.astro';
           <h2 class="text-2xl font-bold text-slate-900 font-heading mb-3">2. Information We Collect</h2>
           <h3 class="text-lg font-semibold text-slate-900 mt-4 mb-2">2.1 Self-Reported Health Information</h3>
           <ul class="list-disc pl-5 space-y-1.5">
-            <li><strong>Symptom, vital &amp; family logs:</strong> Self-reported physical or mental symptoms (1–5 severity, body locations, notes), manually entered vitals (blood pressure, weight, glucose, heart rate, SpO2, temperature), optional read-only Android Health Connect vitals (only if you grant permission), and optional family/dependent care profile labels.</li>
+            <li><strong>Symptom &amp; manual vital logs:</strong> Self-reported physical or mental symptoms (1–5 severity, body locations, notes) and manually entered vitals (blood pressure, weight, glucose, heart rate, SpO2, temperature).</li>
             <li><strong>Medication regimens:</strong> Prescription drug names, dosage amounts, scheduled timing, dose frequency, and self-recorded dose adherence markers.</li>
-            <li><strong>Physician reports &amp; opt-in caregiver alerts:</strong> Custom date ranges, 1-page Pre-Visit PDF summaries formatted for discussion with your healthcare providers, and optional caregiver contact emails/phone numbers solely if you opt in to missed-dose notifications.</li>
+            <li><strong>Physician reports:</strong> Custom date ranges and generated clinical or 1-page Pre-Visit PDF summaries formatted for discussion with your healthcare providers.</li>
           </ul>
 
           <h3 class="text-lg font-semibold text-slate-900 mt-4 mb-2">2.2 Account & Authentication Data</h3>
@@ -76,7 +76,7 @@ import Layout from '../layouts/Layout.astro';
             <div class="border border-slate-200 rounded-xl p-4 bg-slate-50">
               <h4 class="font-bold text-slate-900 mb-1 text-sm">Offline-First Local Storage &amp; On-Device OCR</h4>
               <p class="text-xs text-slate-600">
-                Symptoms, vitals, medications, and prescription bottle photos stay on your device for local parsing. Non-PII public medication and provider verification queries (US openFDA NDC, Health Canada DPD, UK NHS dm+d, EU INN, and CMS NPPES) never transmit patient identities or Rx numbers. Android Health Connect access, when enabled, is strictly read-only for vitals sync and never sold or used for advertising. Optional Smart AI Cleanup strips names, phones, addresses, and Rx numbers before sending redacted label text to US-resident AI endpoints.
+                Symptoms, manually entered vitals, medications, and prescription bottle photos stay on your device for local parsing. Non-PII public medication and provider verification queries (US openFDA NDC and CMS NPPES) never transmit patient identities or Rx numbers. Optional Smart AI Cleanup strips names, phones, addresses, and Rx numbers before sending redacted label text to US-resident AI endpoints.
               </p>
             </div>
             <div class="border border-slate-200 rounded-xl p-4 bg-slate-50">
@@ -189,7 +189,7 @@ import Layout from '../layouts/Layout.astro';
             For any privacy inquiries, data subject access requests, or regulatory communications:
           </p>
           <div class="mt-4 p-5 bg-slate-50 border border-slate-200 rounded-xl space-y-1 text-sm">
-            <p><strong>HealthChrono Inc.</strong></p>
+            <p><strong>HealthChrono</strong></p>
             <p>Attn: Privacy & Data Protection Officer</p>
             <p>Email: <a href="mailto:healthchrono@drit.ninja" class="text-emerald-600 font-semibold underline">healthchrono@drit.ninja</a></p>
             <p>Website: <a href="https://gethealthchrono.com" class="text-emerald-600 font-semibold underline">https://gethealthchrono.com</a></p>
