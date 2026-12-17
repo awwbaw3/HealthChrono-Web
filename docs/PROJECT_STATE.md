@@ -1,4 +1,4 @@
-<!-- v1.1.0 | 20261216 | Plain-English website copy refresh & healthchrono@drit.ninja migration merged through dev (#4) and main (#5), live on Netlify 6b230459bc2548e5bc79cbdd. -->
+<!-- v1.2.0-dev | 20261216 | Phases 1-4 landing/privacy updates merged to dev (#8, 9646c33) and deployed to non-production Netlify dev preview 6b2344edceb46a85fa82c27e. main and https://gethealthchrono.com untouched. -->
 
 ---
 schema_version: 2
@@ -6,22 +6,22 @@ project: HealthChrono Web
 repository: awwbaw3/HealthChrono-Web
 status: active
 priority: high
-current_phase: v1.1.0 Plain-English Copy Refresh & healthchrono@drit.ninja Migration Live & Synced
-current_version: 1.1.0
+current_phase: v1.2.0 Dev Preview (Phases 1-4 Showcase) Deployed to Netlify dev Alias; main Untouched
+current_version: 1.2.0
 branch_strategy: layered
 integration_branch: dev
 production_branch: main
 working_branch: dev
-last_observed_commit: f1a89f274fe2659c0ba15405f84ae06f3db38307
-last_observed_integration_commit: f1a89f274fe2659c0ba15405f84ae06f3db38307
-last_observed_production_commit: 1c7116f7533f1c97708171665a7a40950ef568c8
-last_independently_verified_commit: f1a89f274fe2659c0ba15405f84ae06f3db38307
-last_deployment_at: 2026-12-16T21:37:20.219Z
-updated_at: 2026-12-16T16:48:00-05:00
+last_observed_commit: 9646c33744e780c812f3972a444c69915b3175cb
+last_observed_integration_commit: 9646c33744e780c812f3972a444c69915b3175cb
+last_observed_production_commit: ca651b4689cb6256c15aa1f96db6bc7a439ae2af
+last_independently_verified_commit: 9646c33744e780c812f3972a444c69915b3175cb
+last_deployment_at: 2026-12-17T02:12:11Z
+updated_at: 2026-12-16T21:13:00-05:00
 updated_by: Antigravity Lead Software Architect
 implementation_status: complete
 verification_status: verified
-deployment_status: deployed_production
+deployment_status: deployed_preview
 blocked: false
 agent_reported_completion: true
 independently_verified_completion: true
@@ -30,54 +30,51 @@ verification_pending: true
 
 # Current State
 
-`HealthChrono-Web` (`v1.1.0`) is merged across `dev` (`f1a89f2`) and `main` (`1c7116f`) and deployed live to `https://gethealthchrono.com` (Netlify deploy `6b230459bc2548e5bc79cbdd`, `state: ready`, Astro SSR `ssr` function active), featuring plain-English copy tailored for everyday users (Gen Z through older adults) and migrating all support/contact/form emails from `support@drit.ninja` / `info@drit.ninja` to `healthchrono@drit.ninja` so HealthChrono mail never collides with the Microsoft 365 IT help desk mailbox at `support@drit.ninja`.
+`HealthChrono-Web` (`v1.2.0` on `dev`, commit `9646c33`) is deployed to the non-production Netlify `dev` preview alias (`https://dev--healthchrono-web.netlify.app`, deploy `6b2344edceb46a85fa82c27e`, alongside immutable draft deploy `https://6b234489488c4d289d6b5ce5--healthchrono-web.netlify.app`). Production branch `main` (`ca651b4`) and live production site `https://gethealthchrono.com` remain completely untouched.
 
 # Last Completed Work
 
-- Replaced `support@drit.ninja` / `info@drit.ninja` across [support.ts](file:///d:/p/HealthChrono-Web/src/pages/api/support.ts), [Layout.astro](file:///d:/p/HealthChrono-Web/src/layouts/Layout.astro), [index.astro](file:///d:/p/HealthChrono-Web/src/pages/index.astro), [support.astro](file:///d:/p/HealthChrono-Web/src/pages/support.astro), [support-success.astro](file:///d:/p/HealthChrono-Web/src/pages/support-success.astro), [delete-data.astro](file:///d:/p/HealthChrono-Web/src/pages/delete-data.astro), [privacy.astro](file:///d:/p/HealthChrono-Web/src/pages/privacy.astro), [terms.astro](file:///d:/p/HealthChrono-Web/src/pages/terms.astro), and [README.md](file:///d:/p/HealthChrono-Web/README.md).
-- Rewrote landing page ([index.astro](file:///d:/p/HealthChrono-Web/src/pages/index.astro)), header/footer ([Layout.astro](file:///d:/p/HealthChrono-Web/src/layouts/Layout.astro)), and support/deletion pages in plain, approachable English with a clear `#why-healthchrono` comparison section and a collapsible `Under the Hood: Data Sources, Security & Technology Details` disclosure in `#security`.
-- Updated Netlify environment variables (`RESEND_FROM_EMAIL`, `RESEND_FALLBACK_FROM_EMAIL`, `SUPPORT_TO_EMAIL`) to `healthchrono@drit.ninja` (preserving `RESEND_API_KEY`) and deployed live to Netlify (`6b230459bc2548e5bc79cbdd`).
-- Bumped `package.json` version to `1.1.0` and verified `npm run build` (`0` errors, all 7 routes prerendered + Astro SSR function bundled).
+- Bumped `package.json` to `1.2.0` and updated [index.astro](file:///d:/p/HealthChrono-Web/src/pages/index.astro) and [privacy.astro](file:///d:/p/HealthChrono-Web/src/pages/privacy.astro) on `dev` (`PR #8`, `9646c33`) to showcase HealthChrono `v1.8.0` Phases 1–4 capabilities: symptom correlations, local interaction screening, opt-in caregiver alerts, GLP-1 concentration curves, vitals + optional read-only Health Connect sync, 1-page Pre-Visit Doctor Prep PDFs, persistent repeating alarms, Next-Dose Home Screen widget, pill avatars, Family Care profiles, and US/CA/UK/EU catalogs (`openFDA`, `Health Canada DPD`, `UK NHS dm+d`, `EU INN`, `CMS NPPES`).
+- Verified `npm run build` (`healthchrono-web@1.2.0`, 7 routes prerendered + Astro SSR function bundled in `2.32s`).
+- Deployed non-production Netlify previews (no `--prod` flag): immutable draft `6b234489488c4d289d6b5ce5` (`https://6b234489488c4d289d6b5ce5--healthchrono-web.netlify.app`) and `dev` alias `6b2344edceb46a85fa82c27e` (`https://dev--healthchrono-web.netlify.app`).
 
 # Exact Stopping Point
 
-All `v1.1.0` changes are verified, deployed live to Netlify (`6b230459bc2548e5bc79cbdd`), and merged through `dev` (PR `#4`) and `main` (PR `#5`).
+`v1.2.0` web updates are merged into `dev` (`PR #8`, `9646c33`) and verified live on the non-production Netlify `dev` preview alias; `main` and `https://gethealthchrono.com` remain untouched.
 
 # Next Concrete Action
 
-1. Optionally send one live test ticket from `https://gethealthchrono.com/support` to confirm `healthchrono@drit.ninja` end-to-end delivery.
-2. Triage GitHub Dependabot dependency alerts on `main`.
-3. Optionally upgrade Resend beyond the 3-domain limit if sending from `@gethealthchrono.com` is desired later.
+1. Review `https://dev--healthchrono-web.netlify.app` alongside internal Android testers.
+2. Promote `dev` to `main` and deploy production only when explicitly approved by the user after internal testing.
 
 # Blockers
 
-- `Resend-Ninjas` account remains at its 3-domain limit (`drit.ninja`, `copperdemerits.com`, `ninjasecure365.com`), so transactional sending uses verified `healthchrono@drit.ninja` until upgraded.
+- None for `dev` preview.
 
 # Open Human Decisions
 
-- Confirm whether `healthchrono@drit.ninja` in Microsoft 365 will be an alias on `info@drit.ninja` or a dedicated Shared Mailbox, and when to upgrade Resend if sending from `@gethealthchrono.com` is desired later.
+- Approve promoting `dev` (`v1.2.0` web preview) to `main` / live `https://gethealthchrono.com` when `HealthChrono` `v1.8.0` leaves testing.
 
 # Agent-Reported Completion
 
-- Plain-English copy refresh (`v1.1.0`), full `healthchrono@drit.ninja` migration across code, templates, and Netlify env vars, clean `npm run build`, live Netlify deployment (`6b230459bc2548e5bc79cbdd`), and PR to `dev`.
+- Updated landing page & privacy policy for HealthChrono `v1.8.0` Phases 1–4 (`package.json` `1.2.0`), built Astro SSR bundle cleanly, merged PR `#8` into `dev`, and deployed Netlify draft + `dev` alias previews without modifying `main` or production.
 
 # Independently Verified Completion
 
-- `npm run build` exited `0` (`healthchrono-web@1.1.0`, all 7 routes prerendered, Astro SSR function bundled in 2.51s).
-- Zero stale occurrences of `info@drit.ninja` or `support@drit.ninja` in `src/` or `README.md`.
-- Netlify deploy `6b230459bc2548e5bc79cbdd` reached `state: ready` (`published_at: 2026-12-16T21:37:20.219Z`, `0` secret scan matches across 32 files, `ssr` function live).
-- Live HTTP `200` confirmed on `/`, `/support`, `/delete-data`, `/privacy`, `/terms`, `/support-success` (and direct Netlify deploy URL confirmed `healthchrono@drit.ninja` present with zero stale `info@drit.ninja`/`support@drit.ninja` on all 6 pages); `POST https://gethealthchrono.com/api/support` returned expected `400` validation JSON.
+- `npm run build` exited `0` (`healthchrono-web@1.2.0`, 7 static routes prerendered + Astro SSR function bundled).
+- `https://dev--healthchrono-web.netlify.app/` returned HTTP `200` with `v1.8.0` and `Health Connect`; `https://dev--healthchrono-web.netlify.app/privacy` returned HTTP `200` with `Health Connect` and `Health Canada DPD`.
+- `https://gethealthchrono.com/` returned HTTP `200` still serving prior production copy (`v1.8.0=False`, `Health Connect=False`, `v1.6.9=True`), confirming production was untouched.
 
 # Verification Still Pending
 
-- End-to-end delivery test of `POST /api/support` into the Microsoft 365 `healthchrono@drit.ninja` mailbox/alias after confirming the address exists in M365.
-- Triage of previously recorded GitHub dependency alerts on the default branch.
+- Human review of the `dev` preview URL before any future promotion to `main`.
 
 # Evidence
 
-- **Releases (`awwbaw3/HealthChrono-Web`):** PR `#1` (`2acac9c`), PR `#2` (`88cd1bc`), PR `#3` (`100212e`), PR `#4` (`f1a89f2`, `dev` v1.1.0 plain-English refresh & `healthchrono@drit.ninja` migration), PR `#5` (`1c7116f`, `main` v1.1.0 merge)
-- **Live Netlify Deploy:** `6b230459bc2548e5bc79cbdd` (`https://6b230459bc2548e5bc79cbdd--healthchrono-web.netlify.app` / `https://gethealthchrono.com`, `state: ready`, `2026-12-16T21:37:20.219Z`)
-- **Netlify Env Vars (`d1cb0e43-e1eb-443a-9fa3-4de384f2d915`):** `RESEND_FROM_EMAIL`, `RESEND_FALLBACK_FROM_EMAIL`, `SUPPORT_TO_EMAIL` updated to `healthchrono@drit.ninja` (`2026-12-16T21:36:01Z`–`21:36:04Z`)
+- **Releases (`awwbaw3/HealthChrono-Web`):** PR `#8` (`9646c33`, `dev` v1.2.0 Phases 1–4 showcase & privacy updates); `origin/main` remains untouched at `ca651b4`.
+- **Non-Production Netlify Deploys (`d1cb0e43-e1eb-443a-9fa3-4de384f2d915`):**
+  - `dev` Alias Preview: `6b2344edceb46a85fa82c27e` (`https://dev--healthchrono-web.netlify.app`)
+  - Immutable Draft Preview: `6b234489488c4d289d6b5ce5` (`https://6b234489488c4d289d6b5ce5--healthchrono-web.netlify.app`)
 
 # Resume Instructions
 
