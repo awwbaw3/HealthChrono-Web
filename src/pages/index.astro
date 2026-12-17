@@ -455,7 +455,7 @@ import Layout from '../layouts/Layout.astro';
               <strong class="text-white">On-Device Bottle Reading:</strong> HealthChrono uses Apple Vision (iOS) and Google ML Kit (Android) locally on your device to read prescription label text without uploading bottle images.
             </p>
             <p>
-              <strong class="text-white">Public Medication &amp; Doctor Lookups:</strong> To verify drug strengths and fill in clinic phone numbers, the app queries public, non-identifying US government registries: the FDA National Drug Code Directory (openFDA NDC), the National Library of Medicine (RxTerms / PubChem), and the CMS NPPES NPI Registry.
+              <strong class="text-white">Public Medication &amp; Doctor Lookups:</strong> To verify drug strengths and fill in clinic phone numbers, the app queries public, non-identifying US government registries: the FDA National Drug Code &amp; UNII Substance Registries (openFDA), the National Library of Medicine (RxTerms / RxNav / PubChem), ClinicalTrials.gov, and the CMS NPPES NPI Registry.
             </p>
             <p>
               <strong class="text-white">Optional AI Features:</strong> Smart Bottle Text Cleanup and AI Visit Summaries only run when you explicitly turn them on or tap them. Before sending text to US-resident AI providers, HealthChrono strips your name, phone numbers, street addresses, and Rx numbers on your device first.
@@ -481,7 +481,7 @@ import Layout from '../layouts/Layout.astro';
       <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
         <h2 class="text-xs font-bold uppercase tracking-wider text-emerald-600">Take a Look Inside</h2>
         <p class="text-3xl font-extrabold text-slate-900 font-heading">Clean, Calm &amp; Easy to Read</p>
-        <p class="text-sm text-slate-600">Interface highlights from HealthChrono (rolling out v1.8.1 updates including manual vitals, correlations, persistent reminders, pill icons &amp; Home Screen widget).</p>
+        <p class="text-sm text-slate-600">Interface highlights from HealthChrono (rolling out v1.8.2 updates including manual vitals, correlations, persistent reminders, pill icons, official FDA/NIH lookup &amp; Home Screen widget).</p>
       </div>
 
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-5">
@@ -550,7 +550,7 @@ import Layout from '../layouts/Layout.astro';
             <span class="ml-4 flex-shrink-0 text-slate-400 group-open:rotate-180 transition-transform">▼</span>
           </summary>
           <p class="mt-4 text-sm text-slate-600 leading-relaxed">
-            Your phone reads the bottle label right on your device — photos never leave your phone. To verify drug names and clinic phone numbers, the app checks only public government registries (US openFDA and CMS NPPES) without sending who you are. Optional AI cleanup or visit summaries strip your name, phone numbers, address, and Rx number on your phone first before sending redacted text to US-based servers.
+            Your phone reads the bottle label right on your device — photos never leave your phone. To verify drug names and clinic phone numbers, the app checks only public government registries (US openFDA, NIH/NLM, ClinicalTrials.gov, and CMS NPPES) without sending who you are. Optional AI cleanup or visit summaries strip your name, phone numbers, address, and Rx number on your phone first before sending redacted text to US-based servers.
           </p>
         </details>
 
