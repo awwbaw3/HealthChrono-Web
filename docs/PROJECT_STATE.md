@@ -11,13 +11,13 @@ current_version: 1.2.3
 branch_strategy: layered
 integration_branch: dev
 production_branch: main
-working_branch: fix/copy-and-typo-v1.2.3
-last_observed_commit: aa0cc1f
-last_observed_integration_commit: aa0cc1f
-last_observed_production_commit: e451526
-last_independently_verified_commit: e451526
-last_deployment_at: 2026-12-25T16:19:55Z
-updated_at: 2026-12-25T16:20:00Z
+working_branch: docs/v1.2.3-deploy-state
+last_observed_commit: 2fbcdca
+last_observed_integration_commit: 2fbcdca
+last_observed_production_commit: 28a485f
+last_independently_verified_commit: 28a485f
+last_deployment_at: 2026-12-28T17:39:05Z
+updated_at: 2026-12-28T17:40:00Z
 updated_by: Antigravity Lead Software Architect
 implementation_status: complete
 verification_status: verified
@@ -30,7 +30,7 @@ verification_pending: false
 
 # Current State
 
-`HealthChrono-Web` **`v1.2.2`** is promoted to `main` (`e451526`) and deployed **live in production** at `https://gethealthchrono.com` (Netlify deploy `6b2e979361b5c569acb88c74`). All merged feature, chore, docs, and fix branches have been cleaned up locally and on `origin`, leaving only `dev` and `main`.
+`HealthChrono-Web` **`v1.2.3`** is promoted to `main` (`28a485f`, merged from `dev` `2fbcdca`) and deployed **live in production** at `https://gethealthchrono.com` (Netlify deploy `6b329ea3a9d4a477fedd58bf`). Fixed the `"emergency emergency"` typo on `/terms` and replaced stale `v1.8.2` gallery copy on `/` with evergreen copy. The `#download` links remain intentionally held until public App Store / Google Play approvals.
 
 # Last Completed Work
 
