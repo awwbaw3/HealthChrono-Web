@@ -1,4 +1,4 @@
-<!-- v1.2.2-prod | 20261225 | IT Ninjas LLC legal entity & official US FDA/NIH lookup disclosures promoted to main (e451526) and deployed LIVE to https://gethealthchrono.com (Netlify deploy 6b2e979361b5c569acb88c74). All merged feature/chore/docs/fix branches cleaned locally and remotely. -->
+<!-- v1.2.3 | 20261228 | Fixed terms.astro "emergency emergency" typo and replaced stale v1.8.2 gallery copy on index.astro with evergreen description; #download links intentionally held until public store approvals. -->
 
 ---
 schema_version: 2
@@ -6,12 +6,12 @@ project: HealthChrono Web
 repository: awwbaw3/HealthChrono-Web
 status: active
 priority: high
-current_phase: v1.2.2 Live on Production (https://gethealthchrono.com) — IT Ninjas LLC & Official FDA/NIH Lookup Copy
-current_version: 1.2.2
+current_phase: v1.2.3 Copy & Typo Polish (Pending Store Approval for Download URLs)
+current_version: 1.2.3
 branch_strategy: layered
 integration_branch: dev
 production_branch: main
-working_branch: dev
+working_branch: fix/copy-and-typo-v1.2.3
 last_observed_commit: aa0cc1f
 last_observed_integration_commit: aa0cc1f
 last_observed_production_commit: e451526
