@@ -1,3 +1,4 @@
+<!-- v1.2.4 | 20261229 | Wired permanent Apple App Store (https://apps.apple.com/app/id6808987361) and Google Play (https://play.google.com/store/apps/details?id=ninja.drit.healthchrono) URLs on hero and #download CTA buttons in src/pages/index.astro (uncommitted on feat/official-store-urls-v1.2.4). -->
 <!-- v1.2.3 | 20261228 | Fixed terms.astro "emergency emergency" typo and replaced stale v1.8.2 gallery copy on index.astro with evergreen description; #download links intentionally held until public store approvals. -->
 
 ---
@@ -6,26 +7,26 @@ project: HealthChrono Web
 repository: awwbaw3/HealthChrono-Web
 status: active
 priority: high
-current_phase: v1.2.3 Copy & Typo Polish (Pending Store Approval for Download URLs)
-current_version: 1.2.3
+current_phase: v1.2.4 Official Store URLs (Local Feature Branch)
+current_version: 1.2.4
 branch_strategy: layered
 integration_branch: dev
 production_branch: main
-working_branch: docs/v1.2.3-deploy-state
-last_observed_commit: 2fbcdca
-last_observed_integration_commit: 2fbcdca
-last_observed_production_commit: 28a485f
+working_branch: feat/official-store-urls-v1.2.4
+last_observed_commit: c08fb253374b655f4a23bf67146a2b3f25cf5732
+last_observed_integration_commit: c08fb253374b655f4a23bf67146a2b3f25cf5732
+last_observed_production_commit: 815eb3291df20bd7ab8da16947625d006f53cc3f
 last_independently_verified_commit: 28a485f
 last_deployment_at: 2026-12-28T17:39:05Z
-updated_at: 2026-12-28T17:40:00Z
+updated_at: 2026-12-29T23:32:00Z
 updated_by: Antigravity Lead Software Architect
 implementation_status: complete
-verification_status: verified
-deployment_status: deployed_production
+verification_status: pending
+deployment_status: pending_pr_and_deploy
 blocked: false
 agent_reported_completion: true
-independently_verified_completion: true
-verification_pending: false
+independently_verified_completion: false
+verification_pending: true
 ---
 
 # Current State
@@ -40,11 +41,11 @@ verification_pending: false
 
 # Exact Stopping Point
 
-`v1.2.2` is live on `https://gethealthchrono.com` and synchronized across `dev` and `main`.
+`v1.2.4` is prepared and uncommitted on `feat/official-store-urls-v1.2.4` (branched off `dev` `c08fb253374b655f4a23bf67146a2b3f25cf5732`) with both permanent Apple App Store (`https://apps.apple.com/app/id6808987361`) and Google Play (`https://play.google.com/store/apps/details?id=ninja.drit.healthchrono`) URLs wired into the hero and bottom `#download` CTA buttons.
 
 # Next Concrete Action
 
-None required for `v1.2.2`. Maintain alignment with `HealthChrono` mobile store submissions (`v1.9.6`, Build `29`).
+Commit, open PRs (`feat/official-store-urls-v1.2.4` -> `dev` -> `main`), and deploy to Netlify production upon user confirmation. Note: direct public store URLs currently return HTTP `404` while Play Build `30` and App Store `1.9.12` finish review/propagation.
 
 # Blockers
 
